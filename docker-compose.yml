@@ -1,0 +1,15 @@
+services:
+  feishin:
+    container_name: feishin
+    image: ghcr.io/jeffvli/feishin:latest
+    restart: unless-stopped
+    environment:
+      - SERVER_NAME=jellyfin
+      - SERVER_LOCK=true
+      - SERVER_TYPE=jellyfin
+      - SERVER_URL=
+      - REMOTE_URL=
+      - LEGACY_AUTHENTICATION=false
+      - ANALYTICS_DISABLED=true
+    ports:
+      - 9180:9180
